@@ -1,18 +1,12 @@
 ### Samy Kahwaji
 
-INTP. Android Developer. Tech & Music Enthusiast.
+INTP. Android developer. Into tech and music.
 
-I build open-source Android utilities mostly to make my own life easier. Most of my apps start because I get annoyed by something, whether it’s a bug I stumbled across, a missing feature, or just a task that feels way harder than it should be. Instead of waiting for someone else to fix it, I just build it myself.
+I build open source Android utilities mostly to fix things that annoy me. Most of my apps start because I hit a bug, miss a feature, or just get tired of doing something the hard way. Instead of waiting around for someone else to make it, I just build it myself.
 
-I code whenever I feel like it, usually driven by whatever is bugging me at the moment. I've also got a few other projects in the works that aren't ready to see the light of day yet.
+I work on stuff whenever I feel like it, usually driven by whatever is bugging me that day. Got a few other projects in progress that aren't ready to be released yet.
 
-**Released Projects**
+**Released**
 
-**[WallpaperFx](https://github.com/samykwj/Wallpaperfx)** 
-Progressive blur and custom fade wallpapers.
-
-**[DropAPK](https://github.com/samykwj/DropAPK)**
-Open-source APK manager and sharer.
-
----
-*Building things to fix my own annoyances.*
+- [WallpaperFx](https://github.com/samykwj/Wallpaperfx) — Progressive blur and custom fade wallpapers.
+- [DropAPK](https://github.com/samykwj/DropAPK) — Open-source APK manager and sharer.
